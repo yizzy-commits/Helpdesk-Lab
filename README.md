@@ -1,7 +1,7 @@
 <h1>Helpdesk Lab</h1>
 
 <h2>Intro</h2>
-I learn by doing not reading so I'm doing this lab to simulate an enterprise environment, how that environment handles users/permissions, and the duties someone in a helpdesk position would carry out. I hope you enjoy learning along with me.
+I'm doing this lab to simulate an enterprise environment, how that environment handles users/permissions, and the duties someone in a helpdesk position would carry out. I hope you enjoy learning along with me.
 
 -Liam
 
